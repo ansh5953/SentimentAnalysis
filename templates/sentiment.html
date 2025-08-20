@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Sentiment Analysis - Twitter Sentiment Analysis</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <nav class="navbar">
+        <a href="/" class="nav-logo">SentimentAI</a>
+        <ul class="nav-links">
+            <li><a href="/" class="active">Home</a></li>
+            <li><a href="/about">About</a></li>
+        </ul>
+        <button class="mode-toggle" id="modeToggle" onclick="toggleMode()">🌙</button>
+    </nav>
+    <div class="container">
+        <h2>Sentiment Analysis</h2>
+        <div class="input-group">
+            <input type="text" id="tweetInput" placeholder="Enter tweet text here...">
+            <button onclick="predictSentiment()">
+                <span class="btn-text">Predict Sentiment</span>
+                <span class="btn-icon">🔍</span>
+            </button>
+        </div>
+        <div id="result"></div>
+        <div class="footer">
+            <span>Made with <span style="color:#007bff;">&#10084;</span> using Python &amp; ML</span>
+        </div>
+    </div>
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+    <script src="{{ url_for('static', filename='theme.js') }}"></script>
+</body>
+</html>

@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>About - Twitter Sentiment Analysis</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <nav class="navbar">
+        <a href="/" class="nav-logo">SentimentAI</a>
+        <ul class="nav-links nav-right">
+            <li><a href="/">Home</a></li>
+            <li><a href="/about" class="active">About</a></li>
+        </ul>
+    </nav>
+    <div class="container">
+        <h2>About This Project</h2>
+        <p style="font-size:1.1em;max-width:700px;margin:0 auto 24px auto;text-align:left;">
+            This project, titled <b>"Sentiment Analysis of Tweets"</b>, is developed by <b>Anshdeep</b>, a third-year BSC IT student at Kurukshetra University. The objective of this project is to analyze and determine the sentiment expressed in tweets—whether they are positive, negative, or neutral—using various Python-based machine learning and natural language processing (NLP) libraries.
+        </p>
+        <p style="font-size:1.1em;max-width:700px;margin:0 auto 24px auto;text-align:left;">
+            Leveraging powerful tools such as <b>Flask</b> for building the web interface, <b>Pandas</b> for data manipulation, <b>Scikit-learn</b> for machine learning model training and evaluation, and <b>NLTK</b> and <b>TextBlob</b> for NLP tasks like tokenization, stop word removal, and sentiment scoring, this project processes real-time tweet data to classify emotions effectively.
+        </p>
+        <p style="font-size:1.1em;max-width:700px;margin:0 auto 24px auto;text-align:left;">
+            The trained sentiment analysis model is saved and loaded using <b>Joblib</b>, ensuring efficient deployment and reuse. The web-based user interface, built with Flask, allows users to input tweets and instantly view the predicted sentiment, making it an interactive and practical application of data science.
+        </p>
+        <p style="font-size:1.1em;max-width:700px;margin:0 auto 24px auto;text-align:left;">
+            This project showcases the integration of machine learning with web development and is a testament to <b>Anshdeep’s</b> skills in applying theoretical knowledge to solve real-world problems using Python.
+        </p>
+    </div>
+</body>
+</html>

@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Twitter Sentiment Analysis</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <nav class="navbar">
+        <a href="/" class="nav-logo">SentimentAI</a>
+        <ul class="nav-links">
+            <li><a href="/" class="active">Home</a></li>
+            <li><a href="/about">About</a></li>
+        </ul>
+        <button class="mode-toggle" id="modeToggle" onclick="toggleMode()">🌙</button>
+    </nav>
+    <div class="container">
+        <h2>Welcome to Twitter Sentiment Analysis</h2>
+        <p style="font-size:1.1em;max-width:600px;margin:0 auto 24px auto;">This web app uses Machine Learning and Natural Language Processing to analyze the sentiment of tweets. You can try it out by clicking the button below and entering your own tweet. The app supports both dark and light modes for your comfort.</p>
+        <a href="/sentiment" class="main-action-btn">Go to Sentiment Analysis</a>
+        <div class="footer">
+            <span>Made with <span style="color:#007bff;">&#10084;</span> using Python &amp; ML</span>
+        </div>
+    </div>
+    <script src="{{ url_for('static', filename='theme.js') }}"></script>
+</body>
+</html>
